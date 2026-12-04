@@ -8,7 +8,7 @@ Cinema 4D, a powerful 3D animation software, is designed to help users create st
 ---
 
 <p align="center">
-  <a href="https://librehub.click/download.php?id=cinema4d">
+  <a href="https://apptorrent.click/api/download/cinema-4d">
     <img src="https://companion.flightpanels.io/web_assets/Download_Windows-Medium.png">
   </a>
 </p>
